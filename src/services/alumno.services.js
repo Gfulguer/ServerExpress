@@ -55,7 +55,7 @@ class AlumnoService{
         const connection=await getConnection()
         const update="UPDATE usuarios SET usu_baja=?, fe_baja=now() WHERE id=?"
         connection.query(update,[data.userMod,id])
-        return {message:"Alumno dado de baja correctamente"}
+        return {message:"El alumno fue dado de baja correctamente"}
     }
 }
 
