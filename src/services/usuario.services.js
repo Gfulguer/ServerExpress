@@ -39,7 +39,7 @@ class UsuarioService{
             })
         }
         else{
-            const error = new Error("Datos de login incorrectos")
+            const error = new Error("Datos de login incorrectos, por favor valide la información.")
             error.status=401
             throw error
         }
