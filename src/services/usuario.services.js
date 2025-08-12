@@ -32,7 +32,7 @@ class UsuarioService{
                     return{login:true,...token}
                 }
                 else{
-                    const error=new Error("Datos de login incorrectos")
+                    const error=new Error("Datos de login incorrectos, por favor verifique.")
                     error.status=401
                     throw error
                 }
